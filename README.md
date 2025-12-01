@@ -5,7 +5,7 @@ This project aims to **detect accidents in real-time from CCTV footage** using *
 
 - **Input:** CCTV video footage
 - **Output:** Alerts when an accident is detected (could be a dashboard, notification, or log)
-- **Techniques:** Convolutional Neural Networks (CNNs), Object Detection (YOLOv5/YOLOv8, Faster R-CNN), Video Frame Analysis, OpenCV
+- **Techniques:** Convolutional Neural Networks (CNNs), Object Detection (CNN)
 
 ---
 
@@ -34,13 +34,12 @@ This project aims to **detect accidents in real-time from CCTV footage** using *
 ## Technology Stack
 - **Language:** Python 3.x
 - **Libraries:**
-  - `opencv-python` (Video processing)
   - `numpy` (Array operations)
   - `pandas` (Data management)
   - `tensorflow` / `keras` or `pytorch` (Deep Learning)
   - `matplotlib` / `seaborn` (Visualization)
   - `torchvision` (Object detection models)
-- **Model:** CNN / YOLO / Custom Deep Learning Model for accident detection
+- **Model:** CNN / Custom Deep Learning Model for accident detection
 
 ---
 
