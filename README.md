@@ -7,6 +7,7 @@ This project aims to **detect accidents in real-time from CCTV footage** using *
 - **Output:** Alerts when an accident is detected (could be a dashboard, notification, or log)
 - **Techniques:** Convolutional Neural Networks (CNNs), Object Detection (CNN)
 
+![Accident Detection System Example Image](accident1.png)
 ---
 
 ## Features
